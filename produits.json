@@ -1,0 +1,99 @@
+[
+  {
+    "img": "iphone11.jpg",
+    "nom": "iPhone11",
+    "desc": "128gb",
+    "prix": "139 000"
+  },
+  {
+    "img": "iphone12.jpg",
+    "nom": "iPhone12",
+    "desc": "128gb",
+    "prix": "153 000"
+  },
+  {
+    "img": "iphone13.jpg",
+    "nom": "iPhone13",
+    "desc": "128gb",
+    "prix": "158 000"
+  },
+  {
+    "img": "iphone13.jpg",
+    "nom": "iPhone13",
+    "desc": "256gb",
+    "prix": "173 000"
+  },
+  {
+    "img": "iphone13promax.jpg",
+    "nom": "iPhone13 pro max",
+    "desc": "256gb",
+    "prix": "183 000"
+  },
+  {
+    "img": "iphone14.jpg",
+    "nom": "iPhone14",
+    "desc": "128gb",
+    "prix": "182 000"
+  },
+  {
+    "img": "iphone14.jpg",
+    "nom": "iPhone14",
+    "desc": "256gb",
+    "prix": "192 000"
+  },
+  {
+    "img": "iphone14pro.jpg",
+    "nom": "iPhone14 pro",
+    "desc": "128gb",
+    "prix": "192 000"
+  },
+      {
+    "img": "iphone14pro.jpg",
+    "nom": "iPhone14 pro",
+    "desc": "256gb",
+    "prix": "211 000"
+    },
+    {
+    "img": "iphone14promax.jpg",
+    "nom": "iPhone14 pro max",
+    "desc": "128gb",
+    "prix": "215 000"
+    },
+        {
+    "img": "iphone14promax.jpg",
+    "nom": "iPhone14 pro max",
+    "desc": "256gb",
+    "prix": "218 000"
+    },
+        {
+    "img": "iphone15.jpg",
+    "nom": "iPhone15",
+    "desc": "128gb",
+    "prix": "205 000"
+    },
+        {
+    "img": "iphone15pro.jpg",
+    "nom": "iPhone15 pro",
+    "desc": "128gb",
+    "prix": "218 000"
+    },
+        {
+    "img": "iphone15pro.jpg",
+    "nom": "iPhone15 pro ",
+    "desc": "256gb",
+    "prix": "233 000"
+    },
+        {
+    "img": "iphone15promax.jpg",
+    "nom": "iPhone15 pro max",
+    "desc": "256gb",
+    "prix": "236 000"
+    },
+        {
+    "img": "iphone16.jpg",
+    "nom": "iPhone16",
+    "desc": "128gb",
+    "prix": "220 000"
+    }
+    
+]
